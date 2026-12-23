@@ -1,0 +1,8 @@
+.hover-text span:hover {
+  transform: scale(1.6);
+}
+
+.hover-text span:has(+ span:hover),
+.hover-text span:hover + span {
+  transform: scale(1.25);
+}
