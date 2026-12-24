@@ -30,5 +30,128 @@
   flex-wrap: wrap;
   gap: 25px;
   border: 2px solid white;
-  border-radius: 6px;
+  border-radius: 60px;
+  padding: 15px;
+  margin-bottom: 35px;
 }
+
+.character-chibi {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.character-chibi img {
+  width: 65px;
+  image-rendering: pixelated;
+}
+
+.character-chibi:hover {
+  transform: translateY(-8px) scale(1.2);
+}
+
+.character-chibi.active {
+  filter: drop-shadow(0 0 8px red);
+}
+
+/* main layoutt */
+.character-layout {
+  display: grid;
+  grid-template-columns: 23% 1fr;
+  gap: 5%
+}
+
+/* character fb styling */
+.character-portrait {
+  background-color: #404040;
+  border-radius: 45px;
+  height: 700px;
+  overflow: hidden;
+}
+
+.character-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* right side/info */
+.character-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* lore container */
+.character-lore {
+  border: 2px solid white;
+  border-radius: 45px;
+  padding: 40px;
+  flex: 1;
+  min-height: 300px
+}
+
+.character-lore h2 {
+  font-size: 36px;
+}
+
+.character-lore p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+/*image version*/
+.version-panel {
+  border: 2px solid white;
+  border-radius: 45px;
+  padding: 25px 35px;
+}
+
+#version-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.version-button {
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 50px;
+  padding: 18px 25px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.version-button:hover {
+  transform: scale(1.1);
+  background: #a51924;
+  color: white;
+}
+
+.version-button.active {
+  background: darkred;
+  color: white;
+}
+
+/*mobile layout*/
+@media (max-width: 768px) {
+  .character-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .character-portrait {
+    height: 450px;
+  }
+
+  .character-lore {
+    padding: 25px;
+  }
+}
+
+
+
+
