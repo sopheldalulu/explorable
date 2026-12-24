@@ -78,8 +78,66 @@ Object.entries(characters).forEach(([id, character]) => {
 function selectCharacter(id) {
   const character = characters[id];
 
-  name.textContent = character.name;
-  description.textContent = character.lore;
+    name.textContent = character.name;
+    description.textContent = character.lore;
 
-  document.querySelectorAll(".character-chibi").forEach;
+    document.querySelectorAll(".character-chibi")
+        .forEach(button => {
+            button.classList.toggle(
+                "active",
+                button.dataset.character === id
+            );
+        });
+    versionButtons.innerHTML = "";
+
+    Object.entries(character.versions)
+        .forEach(([versionButtons, path], index) => {
+            const button = document.createElement("button");
+            button.textContent = version;
+            button.className = "version-button";
+
+            button.addEventListener("click", () => {
+                changeImage(path, button, character.name);
+            });
+            versionButtons.appendChild(button);
+
+            if (index === 0) {
+                changeImage(path, button, character.name);
+            }
+        });
 }
+
+//switch character appearance
+function changeImage(path, button, characterName) {
+
+    image.src = path;
+    image.alt = characterName;
+
+    document.querySelectorAll(".version-button")
+        .forEach(btn => btn.classList.remove("active"));
+
+    button.classList.add("active");
+}
+
+//default character
+selectCharacter("leon");
+
+//extra animated effect
+image.animate(
+    [
+        { opacity: 0, transform: "translateX(-15px)" },
+        { opacity: 1, transform: "translateX(0)" }
+    ],
+    {
+        duration: 400,
+        easing: "ease-out"
+    }
+);
+
+
+
+
+
+
+
+
