@@ -49,3 +49,7 @@ const characters = {
     }
 };
 
+const selector = document.getElementById("character-selector");
+const image = document.getElementById("character-image");
+const name = document.getElementById("character-name");
+const description = document.getElementById("character-description");
