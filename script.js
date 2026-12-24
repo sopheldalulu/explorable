@@ -1,0 +1,51 @@
+
+const characters = {
+    leon: {
+        name: "Leon S. Kennedy",
+        /*
+        chibi: "images/leon-chibi.png",
+        lore: "Leon S. Kennedy is a former rookie police officer who survived the Raccoon City outbreak who ends up working for the government branch committed to fighting bioterrorism.",
+
+        versions: {
+            "2 OG": "images/leon-re2.png",
+            "2 R": "images/leon-re2-remake.png",
+            "4 OG": "images/leon-re4.png",
+            "4 R": "images/leon-re4-remake.png",
+            "6 OG": "images/leon-re6.png",
+            "9": "images/leon-re9.png"
+        }
+            */
+
+    },
+
+    claire: {
+        name: "Claire Redfield",
+        /*
+        chibi: "images/claire-chibi.png",
+        
+        lore: "Claire Redfield travels to Raccoon City in search of her brother, Chris.",
+
+        versions: {
+            "2 OG": "images/claire-re2.png",
+            "2 R": "images/claire-re2-remake.png",
+            "CV": "images/claire-code-veronica.png"
+        }
+            */
+    },
+
+    jill: {
+        name: "Jill Valentine",
+        /*
+        chibi: "images/jill-chibi.png",
+
+        lore: "Jill Valentine is a member of S.T.A.R.S. and a survivor of the Raccoon City outbreak. She was kidnapped and experimented on by Albert Wesker, and her current whereabouts are unknown."
+        
+        versions: {
+            "1 OG": "images/jill-re1.png",
+            "3 OG": "images/jill-re3.png",
+            "3 R": "images/jill-re3-remake.png"
+        }
+            */
+    }
+};
+
