@@ -1,8 +1,7 @@
-
 const characters = {
-    leon: {
-        name: "Leon S. Kennedy",
-        /*
+  leon: {
+    name: "Leon S. Kennedy",
+    /*
         chibi: "images/leon-chibi.png",
         lore: "Leon S. Kennedy is a former rookie police officer who survived the Raccoon City outbreak who ends up working for the government branch committed to fighting bioterrorism.",
 
@@ -15,12 +14,11 @@ const characters = {
             "9": "images/leon-re9.png"
         }
             */
+  },
 
-    },
-
-    claire: {
-        name: "Claire Redfield",
-        /*
+  claire: {
+    name: "Claire Redfield",
+    /*
         chibi: "images/claire-chibi.png",
         
         lore: "Claire Redfield travels to Raccoon City in search of her brother, Chris.",
@@ -31,11 +29,11 @@ const characters = {
             "CV": "images/claire-code-veronica.png"
         }
             */
-    },
+  },
 
-    jill: {
-        name: "Jill Valentine",
-        /*
+  jill: {
+    name: "Jill Valentine",
+    /*
         chibi: "images/jill-chibi.png",
 
         lore: "Jill Valentine is a member of S.T.A.R.S. and a survivor of the Raccoon City outbreak. She was kidnapped and experimented on by Albert Wesker, and her current whereabouts are unknown."
@@ -46,10 +44,42 @@ const characters = {
             "3 R": "images/jill-re3-remake.png"
         }
             */
-    }
+  },
 };
 
 const selector = document.getElementById("character-selector");
 const image = document.getElementById("character-image");
 const name = document.getElementById("character-name");
 const description = document.getElementById("character-description");
+const versionButtons = document.getElementById("version-buttons");
+
+//create the chibi buttons
+Object.entries(characters).forEach(([id, character]) => {
+  const button = document.createElement("button");
+
+  button.className = "character-chibi";
+  button.dataset.character = id;
+  button.setAttribute("aria-label", character.name);
+
+  const chibi = document.createElement("img");
+  chibi.src = character.chibi;
+  chibi.alt = character.name;
+
+  button.appendChild(chibi);
+
+  button.addEventListener("click", () => {
+    selectCharacter(id);
+  });
+
+  selector.appendChild(button);
+});
+
+//change selected character
+function selectCharacter(id) {
+  const character = characters[id];
+
+  name.textContent = character.name;
+  description.textContent = character.lore;
+
+  document.querySelectorAll(".character-chibi").forEach;
+}
