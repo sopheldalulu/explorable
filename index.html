@@ -4,7 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>resident evil</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
 
     <h1 class="hover-text">
       <span>R</span><span>E</span><span>S</span><span>I</span><span>D</span
@@ -15,5 +16,29 @@
       Resident Evil is a survival horror video game franchise created by Capcom.
     </p>
   </head>
-  <body></body>
+  <body>
+    <section class="character-guide">
+      <!-- top char selection bar -->
+      <div id="character-selector"></div>
+      <div class="character-layout">
+        <!--left full body image -->
+        <div class="character-portrait">
+          <img id="character-image" src="" alt="" />
+        </div>
+        <!-- right side info-->
+        <div class="character-details">
+          <!-- lore -->
+          <div class="character-lore">
+            <h2 id="character-name"></h2>
+            <p id="character-description"></p>
+          </div>
+          <!-- game version selection -->
+          <div class="version-panel">
+            <p>Image Version:</p>
+            <div id="version-buttons"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
 </html>

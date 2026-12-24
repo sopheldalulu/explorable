@@ -16,3 +16,19 @@
 .hover-text span:hover + span {
   transform: scale(1.25);
 }
+
+.character-guide {
+  width: 85%;
+  margin: 40px auto;
+  color: white;
+}
+
+#character-selector {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  border: 2px solid white;
+  border-radius: 6px;
+}
