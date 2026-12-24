@@ -1,6 +1,8 @@
 .hover-text span {
   display: inline-block;
-  transition: transform 0.25s ease, color 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease;
 }
 
 .hover-text span:hover {
@@ -59,7 +61,7 @@
 .character-layout {
   display: grid;
   grid-template-columns: 23% 1fr;
-  gap: 5%
+  gap: 5%;
 }
 
 /* character fb styling */
@@ -89,7 +91,7 @@
   border-radius: 45px;
   padding: 40px;
   flex: 1;
-  min-height: 300px
+  min-height: 300px;
 }
 
 .character-lore h2 {
@@ -151,7 +153,3 @@
     padding: 25px;
   }
 }
-
-
-
-
